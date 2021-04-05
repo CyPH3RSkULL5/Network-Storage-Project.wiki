@@ -27,9 +27,8 @@ Our team, consisting of Quentin Degiorgio, Drew Bikowicz, Noah Beckman, and Sara
 *   Create three Ubuntu Server 20.04 infrastructure servers on the LAN. One of the client machines (client01) will need Apache2 installed. 
 *   A client machine with access to a web browser.
 
-    ```
-💡 MooseFS does not require DNS, it can use IP addresses, but if DNS is configured on the network, hostnames will also work in configuration files. 
-```
+
+### 💡 MooseFS does not require DNS, it can use IP addresses, but if DNS is configured on the network, hostnames will also work in configuration files.
 
 
 
