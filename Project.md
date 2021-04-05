@@ -1,6 +1,8 @@
 MooseFS Build and Install and Test
 Description
+
 Our team, consisting of Quentin Degiorgio, Drew Bikowicz, Noah Beckman, and Sarah Fornaldes, researched, deployed, and tested a MooseFS file share system. Our objective is to deploy the MooseFS file share system on a networked environment, where clients can share files between themselves using a mounted drive.The build consists of two Centos Chunkservers, a CentOS Master server, a CentOS metalogger server, three Ubuntu Server clients, and a client machine with running a web browser. 
+
 GitHub Link
 Presentation Link
 References
