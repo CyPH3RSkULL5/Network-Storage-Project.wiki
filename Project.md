@@ -28,7 +28,7 @@ Our team, consisting of Quentin Degiorgio, Drew Bikowicz, Noah Beckman, and Sara
 *   A client machine with access to a web browser.
 
 
-### 💡 MooseFS does not require DNS, it can use IP addresses, but if DNS is configured on the network, hostnames will also work in configuration files.
+#### 💡 MooseFS does not require DNS, it can use IP addresses, but if DNS is configured on the network, hostnames will also work in configuration files.
 
 
 
@@ -53,10 +53,7 @@ Set the default gateway to your gateway address (10.0.5.2) and DNS to either you
 
 
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
+![Network Diagram](https://user-images.githubusercontent.com/70914096/113922819-c383c680-97b5-11eb-887e-812e24e96664.png)
 
 
 
@@ -114,10 +111,7 @@ In your web browser, access the Web GUI via `<hostname/IP of Master Server>:9425
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
+![Web GUI](https://user-images.githubusercontent.com/70914096/113922917-e3b38580-97b5-11eb-81d9-b31a6b03063e.png)
 
 
 
@@ -152,13 +146,7 @@ nano mfsmetalogger.cfg
 ```
 
 
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
+![Metalogger Config File](https://user-images.githubusercontent.com/70914096/113922983-fb8b0980-97b5-11eb-89e1-8a5d803e3af6.png)
 
 
 ### Start MooseFS Metalogger service
@@ -184,9 +172,8 @@ firewall-cmd --reload
 ## Configure MooseFS Chunkservers
 
 
-```
-💡 Follow these configuration steps for each chunkserver in your environment.
-```
+#### 💡 Follow these configuration steps for each chunkserver in your environment.
+
 
 
 
@@ -218,13 +205,7 @@ nano mfschunkserver.cfg
 ```
 
 
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
+![Chunkserver Config File](https://user-images.githubusercontent.com/70914096/113923025-0a71bc00-97b6-11eb-8a57-acff9f20ef2a.png)
 
 
 ### Create and Format Partition on the Second Drive
@@ -296,9 +277,8 @@ systemctl start moosefs-chunkserver
 ## Configure Clients
 
 
-```
-💡 Follow these configuration steps for each client in your environment.
-```
+#### 💡 Follow these configuration steps for each client in your environment.
+
 
 
 
@@ -333,12 +313,7 @@ mfsmount /root/moose -H <hostname/IP of master server>
 ```
 
 
-
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image5.png "image_tooltip")
+![Mounted Drive 1](https://user-images.githubusercontent.com/70914096/113923274-5e7ca080-97b6-11eb-9b79-ea7350114c7b.png)
 
 
 For the Apache2 client (client01), use the following command to mount `/var/www/html/moose`:
@@ -349,22 +324,14 @@ mfsmount /var/www/html/moose -H <hostname/IP of master server>
 ```
 
 
-
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image6.png "image_tooltip")
+![Mounted Drive 2](https://user-images.githubusercontent.com/70914096/113923310-69cfcc00-97b6-11eb-821b-c4ee0acffb0a.png)
 
 
 The clients should now be visible in the MooseFS dashboard:
 
 
 
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image7.png "image_tooltip")
+![Dashboard](https://user-images.githubusercontent.com/70914096/113923365-77855180-97b6-11eb-986c-8393ed284462.png)
 
 
 
